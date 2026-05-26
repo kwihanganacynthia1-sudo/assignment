@@ -1,7 +1,8 @@
-public class Person {
+public abstract class Person {
     private String name;
     private int id;
     private int age;
+    private String email;
 
     public Person(String name, int age, int id) {
         this.name = name;
